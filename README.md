@@ -25,7 +25,7 @@ ZEOREXT — DIGITAL CREATOR PROFILE
 <div align="center" style="color:#d1d5db; font-size:14px; line-height:1.7;">
 
 <b>Exploring the intersection of art, creativity, and technology.</b><br><br>
-Designing visual experiences, building creative projects, and documenting the journey of continuous learning and creation.
+Designing visual experiences, building creative projects, and sharing the journey of continuous learning and creation.
 
 </div>
 
